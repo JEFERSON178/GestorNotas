@@ -1,0 +1,30 @@
+INICIO
+    MIENTRAS VERDADERO HACER
+        IMPRIMIR "===== MENÚ DEL GESTOR DE NOTAS ====="
+        IMPRIMIR "1. Registrar nota"
+        IMPRIMIR "2. Mostrar notas"
+        IMPRIMIR "3. Editar nota"
+        IMPRIMIR "4. Eliminar nota"
+        IMPRIMIR "5. Calcular promedio"
+        IMPRIMIR "6. Salir"
+        IMPRIMIR "Seleccione una opción:"
+        LEER opcion
+
+        SI opcion = 1 ENTONCES
+            <registrar_nota>
+        SINO SI opcion = 2 ENTONCES
+            <mostrar_notas>
+        SINO SI opcion = 3 ENTONCES
+            <editar_nota>
+        SINO SI opcion = 4 ENTONCES
+            <eliminar_nota>
+        SINO SI opcion = 5 ENTONCES
+            <calcular_promedio>
+        SINO SI opcion = 6 ENTONCES
+            IMPRIMIR "Saliendo del programa..."
+            SALIR
+        SINO
+            IMPRIMIR "Opción no válida. Intente de nuevo."
+        FIN_SI
+    FIN_MIENTRAS
+FIN
